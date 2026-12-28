@@ -1,7 +1,7 @@
 {
   "source": "PCSO Search Lotto Draw Result by Date",
   "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
-  "updatedAt": "2026-12-27T18:26:39.843Z",
+  "updatedAt": "2026-12-28T16:23:56.359Z",
   "records": [
     {
       "id": "2D-2PM-2026-06-05-2PM",
@@ -30555,6 +30555,154 @@
         2
       ],
       "jackpot": 500196419.56,
+      "winners": 0,
+      "sourceLabel": "PCSO Official Auto Sync",
+      "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
+      "status": "official"
+    },
+    {
+      "id": "2D-2PM-2026-12-28-2PM",
+      "seriesCode": "2D-2PM",
+      "drawDate": "2026-12-28",
+      "drawTime": "2PM",
+      "numbers": [
+        30,
+        1
+      ],
+      "jackpot": 4000,
+      "winners": 194,
+      "sourceLabel": "PCSO Official Auto Sync",
+      "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
+      "status": "official"
+    },
+    {
+      "id": "3D-2PM-2026-12-28-2PM",
+      "seriesCode": "3D-2PM",
+      "drawDate": "2026-12-28",
+      "drawTime": "2PM",
+      "numbers": [
+        2,
+        4,
+        2
+      ],
+      "jackpot": 4500,
+      "winners": 449,
+      "sourceLabel": "PCSO Official Auto Sync",
+      "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
+      "status": "official"
+    },
+    {
+      "id": "2D-5PM-2026-12-28-5PM",
+      "seriesCode": "2D-5PM",
+      "drawDate": "2026-12-28",
+      "drawTime": "5PM",
+      "numbers": [
+        16,
+        16
+      ],
+      "jackpot": 4000,
+      "winners": 582,
+      "sourceLabel": "PCSO Official Auto Sync",
+      "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
+      "status": "official"
+    },
+    {
+      "id": "3D-5PM-2026-12-28-5PM",
+      "seriesCode": "3D-5PM",
+      "drawDate": "2026-12-28",
+      "drawTime": "5PM",
+      "numbers": [
+        2,
+        4,
+        0
+      ],
+      "jackpot": 4500,
+      "winners": 269,
+      "sourceLabel": "PCSO Official Auto Sync",
+      "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
+      "status": "official"
+    },
+    {
+      "id": "2D-9PM-2026-12-28-9PM",
+      "seriesCode": "2D-9PM",
+      "drawDate": "2026-12-28",
+      "drawTime": "9PM",
+      "numbers": [
+        6,
+        15
+      ],
+      "jackpot": 4000,
+      "winners": 555,
+      "sourceLabel": "PCSO Official Auto Sync",
+      "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
+      "status": "official"
+    },
+    {
+      "id": "3D-9PM-2026-12-28-9PM",
+      "seriesCode": "3D-9PM",
+      "drawDate": "2026-12-28",
+      "drawTime": "9PM",
+      "numbers": [
+        1,
+        6,
+        5
+      ],
+      "jackpot": 4500,
+      "winners": 593,
+      "sourceLabel": "PCSO Official Auto Sync",
+      "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
+      "status": "official"
+    },
+    {
+      "id": "4D-2026-12-28-9PM",
+      "seriesCode": "4D",
+      "drawDate": "2026-12-28",
+      "drawTime": "9PM",
+      "numbers": [
+        8,
+        4,
+        3,
+        9
+      ],
+      "jackpot": 77137,
+      "winners": 14,
+      "sourceLabel": "PCSO Official Auto Sync",
+      "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
+      "status": "official"
+    },
+    {
+      "id": "6-45-2026-12-28-9PM",
+      "seriesCode": "6-45",
+      "drawDate": "2026-12-28",
+      "drawTime": "9PM",
+      "numbers": [
+        18,
+        2,
+        4,
+        27,
+        10,
+        41
+      ],
+      "jackpot": 57551606.78,
+      "winners": 2,
+      "sourceLabel": "PCSO Official Auto Sync",
+      "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
+      "status": "official"
+    },
+    {
+      "id": "6-55-2026-12-28-9PM",
+      "seriesCode": "6-55",
+      "drawDate": "2026-12-28",
+      "drawTime": "9PM",
+      "numbers": [
+        36,
+        5,
+        24,
+        15,
+        53,
+        17
+      ],
+      "jackpot": 74782628.49,
       "winners": 0,
       "sourceLabel": "PCSO Official Auto Sync",
       "sourceUrl": "https://www.pcso.gov.ph/SearchLottoResult.aspx",
